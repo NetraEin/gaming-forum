@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multikill — Login / Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="site-header">
+    <span class="site-title">Multikill</span>
+    <div id="header-actions">
+        <input type="text" id="search-field" placeholder="Search...">
+        <a href="login.html"><button id="register-btn">Register</button></a>
+        <a href="login.html"><button id="sign-in-btn">Sign in</button></a>
+        <button class="toggle-btn">Light/Dark</button>
+    </div>
+</header>
+<nav id="site-nav">
+    <ul>
+        <li><a href="index.html">Latest Forums</a></li>
+        <li><a href="servers.html">Servers</a></li>
+        <li><a href="#">Store</a></li>
+        <li><a href="https://discord.com" target="_blank">Discord</a></li>
+    </ul>
+</nav>
+
+<main>
+    <div class="auth-container">
+        <section class="login-form">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="text"     id="login-username" placeholder="Username">
+                <input type="password" id="login-password" placeholder="Password">
+                <button type="submit">Login</button>
+            </form>
+        </section>
+
+        <section class="register-form">
+            <h2>Register</h2>
+            <form id="register-form">
+                <input type="text"     id="register-username" placeholder="Username">
+                <input type="password" id="register-password" placeholder="Password">
+                <input type="password" id="register-confirm"  placeholder="Confirm password">
+                <button type="submit">Register</button>
+            </form>
+        </section>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

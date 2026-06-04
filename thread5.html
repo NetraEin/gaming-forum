@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multikill — Gaming Forum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── Paste header-nav.html here on every page ── -->
+<header id="site-header">
+    <span class="site-title">Multikill</span>
+    <div id="header-actions">
+        <input type="text" id="search-field" placeholder="Search...">
+        <a href="login.html"><button id="register-btn">Register</button></a>
+        <a href="login.html"><button id="sign-in-btn">Sign in</button></a>
+        <button class="toggle-btn">Light/Dark</button>
+    </div>
+</header>
+<nav id="site-nav">
+    <ul>
+        <li><a href="index.html" class="active">Latest Forums</a></li>
+        <li><a href="servers.html">Servers</a></li>
+        <li><a href="#">Store</a></li>
+        <li><a href="https://discord.com" target="_blank">Discord</a></li>
+    </ul>
+</nav>
+
+<main>
+    <article class="thread-post">
+    <h1>Title: Is anyone else still getting "CS:</h1>
+    <p>Posted by:Victor · May 17, 2025</p>
+    <p>Valve said sub-tick would make 64-tick and 128-tick obsolete because "what you see is what you get." But honestly,
+    I'm still dying behind walls. My shots feel crisp when I'm holding an angle, but peeker's advantage feels insane right
+    now. Is it a server latency issue, or is the sub-tick architecture just overcompensating for movement? How is everyone
+    else feeling about it?</p>
+    </article>
+
+
+    <section class="replies">
+        <h2>Replies</h2>
+        <article class="reply">
+            <p>AWPer_Hand</p>
+            <p>Honestly, my AWP flicks have never felt more consistent. In GO, I felt like half my shots ghosted through
+            models on 64-tick matchmaking. Now, if I click on them, they drop. But I agree with you on the dying behind walls
+            thing—the server registers the hit at the exact millisecond they fired, but your client doesn't catch up until you're
+            already in cover. It looks awful, but the math is technically correct.</p>
+        </article>
+        <article class="reply">
+                <p>RushB_NoStop</p>
+                <p>Sub-tick is a myth. I sprayed a full AK mag into a guy at point-blank on Mirage B-site
+                and hit him for 27 in 1. Volvo pls fix.</p>
+        </article>
+    </section>
+
+
+    <section class="reply-form">
+        <h2>Post a reply</h2>
+        <form>
+            <textarea></textarea>
+            <button>Submit</button>
+        </form>
+    </section>
+
+    <section class="report-form">
+        <h2>Upload Screenshot</h2>
+            <form>
+                <input type="file">
+                <button>Upload</button>
+            </form>
+    </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

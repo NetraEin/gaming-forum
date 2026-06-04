@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multikill — Gaming Forum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="site-header">
+    <span class="site-title">Multikill</span>
+    <div id="header-actions">
+        <input type="text" id="search-field" placeholder="Search...">
+        <button id="new-thread-btn" style="display:none">+ New Thread</button>
+        <a href="login.html"><button id="register-btn">Register</button></a>
+        <a href="login.html"><button id="sign-in-btn">Sign in</button></a>
+        <button class="toggle-btn">Light/Dark</button>
+    </div>
+</header>
+<nav id="site-nav">
+    <ul>
+        <li><a href="index.html" class="active">Latest Forums</a></li>
+        <li><a href="servers.html">Servers</a></li>
+        <li><a href="#">Store</a></li>
+        <li><a href="https://discord.com" target="_blank">Discord</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="trending">
+        <h2>Trending</h2>
+        <div class="trending-cards">
+            <article class="thread-card">
+                <h3><a href="thread1.html">Ornstein and Smough — hardest double boss ever made?</a></h3>
+                <p>[PC / Console] · 64 replies</p>
+            </article>
+            <article class="thread-card">
+                <h3><a href="thread2.html">Anyone else still doing SL1 runs in 2025?</a></h3>
+                <p>[PC / Console] · 17 replies</p>
+            </article>
+            <article class="thread-card">
+                <h3><a href="thread3.html">Is TF2 actually dead or am I crazy?</a></h3>
+                <p>[PC] · 112 replies</p>
+            </article>
+            <article class="thread-card">
+                <h3><a href="thread4.html">Best expansion of all time and why it's Wrath</a></h3>
+                <p>[PC] · 91 replies</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="latest" id="latest-threads">
+        <h2>Latest Threads</h2>
+        <article class="thread-card">
+            <h3><a href="thread1.html">CS2: Newest update</a></h3>
+            <p>[PC] · 31 replies</p>
+        </article>
+        <article class="thread-card">
+            <h3><a href="thread5.html">The subtick update feels like CS:GO all over again</a></h3>
+            <p>[PC] · 4 replies</p>
+        </article>
+        <article class="thread-card">
+            <h3><a href="thread6.html">Best loadout for competitive Soldier — discuss</a></h3>
+            <p>[PC] · 43 replies</p>
+        </article>
+    </section>
+    <div id="create-thread-modal">
+        <div class="modal-box">
+            <h2>New Thread</h2>
+            <input type="text" id="thread-title" placeholder="Thread title…" maxlength="120">
+            <textarea id="thread-body" rows="5" placeholder="What's on your mind?"></textarea>
+            <div class="modal-actions">
+                <button id="modal-cancel">Cancel</button>
+                <button id="modal-submit">Post Thread</button>
+            </div>
+        </div>
+    </div>
+    <template id="thread-template">
+    <article class="thread-card">
+        <h3 class="thread-title"></h3>
+        <p class="thread-author"></p>
+        <button class="delete-btn" style="display:none;">Delete</button>
+    </article>
+</template>
+
+<section id="latest-threads">
+    <h2>Latest Threads</h2>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
